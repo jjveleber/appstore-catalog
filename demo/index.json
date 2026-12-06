@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-06T20:48:31Z",
+  "apps": [
+    {
+      "id": "notes",
+      "packageName": "com.jeremyveleber.sample.notes",
+      "name": "Pocket Notes",
+      "tagline": "Quick notes that stay on your device",
+      "description": "Pocket Notes is a tiny notepad for things you want to jot down fast. Nothing is synced or uploaded. Your notes live only on your phone.",
+      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-notes-v1.0/icon.png",
+      "screenshots": {
+        "phone": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-notes-v1.0/phone-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-notes-v1.0/phone-2.png"
+        ],
+        "tablet": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-notes-v1.0/tablet-1.png"
+        ]
+      },
+      "versionCode": 1,
+      "versionName": "1.0",
+      "minSdk": 30,
+      "targetSdk": 36,
+      "abis": [],
+      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-notes-v1.0/notes-v1.0.apk",
+      "apkSha256": "689e326dc2a9941e356b593b4f2b49dec52da2f8cd56fd4d07a53b5eaf94e8a0",
+      "apkSize": 2106350,
+      "signerSha256": "016ca90465f22c3f61cea12ccdfa3902f470436f012ec36e1c719a393ae87db7",
+      "permissions": [],
+      "changelog": "First release.",
+      "sourceUrl": "https://github.com/jjveleber/appstore",
+      "updatedAt": "2026-12-06T20:48:31Z"
+    },
+    {
+      "id": "timer",
+      "packageName": "com.jeremyveleber.sample.timer",
+      "name": "Tea Timer",
+      "tagline": "Steep it right, every time",
+      "description": "Tea Timer knows how long each kind of tea wants to steep. Pick a tea, start the timer, and get a nudge when it is ready. It works fully offline.",
+      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-timer-v2.0/icon.png",
+      "screenshots": {
+        "phone": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-timer-v2.0/phone-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-timer-v2.0/phone-2.png"
+        ],
+        "tablet": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-timer-v2.0/tablet-1.png"
+        ]
+      },
+      "versionCode": 2,
+      "versionName": "2.0",
+      "minSdk": 30,
+      "targetSdk": 36,
+      "abis": [],
+      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-timer-v2.0/timer-v2.0.apk",
+      "apkSha256": "44bf2a60eb1ab2fd43e95c72b39c512bace056cf35f4fa38f460a4264d11f2f3",
+      "apkSize": 2106346,
+      "signerSha256": "016ca90465f22c3f61cea12ccdfa3902f470436f012ec36e1c719a393ae87db7",
+      "permissions": [],
+      "changelog": "Added a timer for green tea.",
+      "updatedAt": "2026-12-06T20:48:31Z"
+    },
+    {
+      "id": "tides",
+      "packageName": "com.jeremyveleber.sample.tides",
+      "name": "Tide Table",
+      "tagline": "Today's highs and lows at a glance",
+      "description": "Tide Table shows today's high and low tides for your harbour on one screen. Swipe to see the rest of the week. Sample data only, not for navigation.",
+      "note": "Sample tide data is made up. Do not use it to plan a trip on the water.",
+      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-tides-v2.0/icon.png",
+      "screenshots": {
+        "phone": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-tides-v2.0/phone-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-tides-v2.0/phone-2.png"
+        ],
+        "tablet": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-tides-v2.0/tablet-1.png"
+        ]
+      },
+      "versionCode": 2,
+      "versionName": "2.0",
+      "minSdk": 30,
+      "targetSdk": 36,
+      "abis": [],
+      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-tides-v2.0/tides-v2.0.apk",
+      "apkSha256": "27ef3f8c28032bbd8b3b8e3886472f958623ebd5daafe9bfbc6281f6a5d59b89",
+      "apkSize": 2106350,
+      "signerSha256": "016ca90465f22c3f61cea12ccdfa3902f470436f012ec36e1c719a393ae87db7",
+      "permissions": [],
+      "changelog": "Added a week view.",
+      "updatedAt": "2026-12-06T20:48:31Z"
+    },
+    {
+      "id": "sketch",
+      "packageName": "com.jeremyveleber.sample.sketch",
+      "name": "Sketchpad",
+      "tagline": "Doodle with your finger or a stylus",
+      "description": "Sketchpad is a simple canvas for quick doodles. Draw with a finger or a stylus, pick a colour, and undo mistakes. Works well on phones and tablets.",
+      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-sketch-v2.0/icon.png",
+      "screenshots": {
+        "phone": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-sketch-v2.0/phone-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-sketch-v2.0/phone-2.png"
+        ],
+        "tablet": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-sketch-v2.0/tablet-1.png"
+        ]
+      },
+      "versionCode": 2,
+      "versionName": "2.0",
+      "minSdk": 30,
+      "targetSdk": 36,
+      "abis": [],
+      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-sketch-v2.0/sketch-v2.0.apk",
+      "apkSha256": "21a5275aae37af935955219976e0f406b283c1ce7314b066fee3695238f7862b",
+      "apkSize": 2106358,
+      "signerSha256": "016ca90465f22c3f61cea12ccdfa3902f470436f012ec36e1c719a393ae87db7",
+      "permissions": [],
+      "changelog": "Added an undo button.",
+      "updatedAt": "2026-12-06T20:48:31Z"
+    },
+    {
+      "id": "stars",
+      "packageName": "com.jeremyveleber.sample.stars",
+      "name": "Star Finder",
+      "tagline": "Point your phone at the sky",
+      "description": "Star Finder uses your phone's sensors to show which stars and planets you are looking at. It needs a recent phone with good motion sensors. Best used on a clear night.",
+      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-stars-v1.0/icon.png",
+      "screenshots": {
+        "phone": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-stars-v1.0/phone-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-stars-v1.0/phone-2.png"
+        ],
+        "tablet": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-stars-v1.0/tablet-1.png"
+        ]
+      },
+      "versionCode": 1,
+      "versionName": "1.0",
+      "minSdk": 36,
+      "targetSdk": 36,
+      "abis": [],
+      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-stars-v1.0/stars-v1.0.apk",
+      "apkSha256": "f460a90d3b7b044975f357ef3f255aee416b517ad6660bdf90224e8acb01ffc8",
+      "apkSize": 2091150,
+      "signerSha256": "016ca90465f22c3f61cea12ccdfa3902f470436f012ec36e1c719a393ae87db7",
+      "permissions": [],
+      "changelog": "First release.",
+      "developer": {
+        "name": "Sample Developer",
+        "url": "https://example.com"
+      },
+      "updatedAt": "2026-12-06T20:48:31Z"
+    }
+  ]
+}
