@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:33:23Z",
+  "generatedAt": "2026-12-13T22:19:07Z",
   "apps": [
     {
       "id": "notes",
@@ -174,17 +174,17 @@
       "name": "Bustle",
       "tagline": "A personal app store",
       "description": "Bustle installs and updates a small set of apps straight from their own catalog, with no Play account in the way. Browse what is available, install it, and update everything in one place. Bustle updates itself too.",
-      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-bustle-v0.2.1/icon.png",
+      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-bustle-v0.2.2/icon.png",
       "screenshots": {
         "phone": [
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-bustle-v0.2.1/phone-1.png"
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-bustle-v0.2.2/phone-1.png"
         ],
         "tablet": [
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-bustle-v0.2.1/tablet-1.png"
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-bustle-v0.2.2/tablet-1.png"
         ]
       },
-      "versionCode": 3,
-      "versionName": "0.2.1",
+      "versionCode": 4,
+      "versionName": "0.2.2",
       "minSdk": 30,
       "targetSdk": 36,
       "abis": [
@@ -193,8 +193,8 @@
         "x86",
         "x86_64"
       ],
-      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-bustle-v0.2.1/bustle-v0.2.1.apk",
-      "apkSha256": "798213b60a026c22c77a3ce5736ab3517341d743cd39a510b715c832e96479ab",
+      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-bustle-v0.2.2/bustle-v0.2.2.apk",
+      "apkSha256": "4996d02adc713803e2cc9ef33f314978c86bbfc88c9e8ee3e7a81763464642a0",
       "apkSize": 27507528,
       "permissions": [
         "android.permission.INTERNET",
@@ -205,8 +205,7 @@
         "android.permission.ENFORCE_UPDATE_OWNERSHIP",
         "com.jeremyveleber.appstore.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "changelog": "A demo release, to show Bustle updating itself.",
-      "updatedAt": "2026-12-13T21:33:23Z",
+      "updatedAt": "2026-12-13T22:19:07Z",
       "signerSha256": "60c82a63bc7b47ffae670f25d7950259cf2cf00ab9af3bb6bd33f3af93a733a5"
     }
   ]
