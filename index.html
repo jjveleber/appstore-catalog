@@ -1,1 +1,40 @@
-<!DOCTYPE html><html><head><meta charset="utf-8"><title>Bustle</title></head><body><p>Bustle is coming soon.</p></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bustle</title>
+<!-- Written from the emulators (Android 11 tablet, Android 17 phone). Wording and screens are checked on real devices in M5. The Play Protect wording was not captured on an emulator. -->
+<style>
+body{font-family:system-ui,sans-serif;line-height:1.5;max-width:36rem;margin:0 auto;padding:1rem;color:#1c1b1f;background:#fffbfe}
+h1{font-size:2rem;margin-bottom:.25rem}
+h2{font-size:1.3rem;margin-top:2rem}
+.button{display:inline-block;background:#1b6b50;color:#fff;font-size:1.2rem;font-weight:bold;text-decoration:none;padding:.8rem 1.5rem;border-radius:2rem}
+.button:focus,.button:hover{background:#12513c}
+img{display:block;max-width:100%;height:auto;margin:.75rem 0;border:1px solid #cac4d0;border-radius:.5rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Bustle</h1>
+<p>Bustle is a small app store for Jeremy's own Android apps. It installs them and keeps them up to date, without Google Play.</p>
+<p><a class="button" href="https://github.com/jjveleber/appstore-catalog/releases/download/bustle-latest/bustle.apk">Download Bustle</a></p>
+
+<h2>1. Allow your browser to install apps</h2>
+<p>When the download finishes, Android may say your browser is not allowed to install apps. Open the setting it offers and turn on <b>Allow from this source</b> for the browser you used, then open the download again.</p>
+<img src="img/browser-unknown-apps.jpg" width="400" height="511" alt="Android settings screen titled Install unknown apps for Chrome, with the switch Allow from this source turned off">
+
+<h2>2. Play Protect may ask about the app</h2>
+<p>Google Play Protect can show a prompt about an app from an unknown developer. Tap <b>More details</b>, then <b>Install anyway</b>. Do not tap <b>Don't install</b>, and do not send the app for scanning unless you want to.</p>
+
+<h2>3. Allow Bustle to install apps</h2>
+<p>The first time you tap Install in Bustle, it asks for your OK once. Tap <b>Continue</b>. Android opens the setting for Bustle: turn on <b>Allow from this source</b>, then go back.</p>
+<img src="img/bustle-sheet.jpg" width="400" height="241" alt="Bustle bottom sheet saying To install apps, Bustle needs your OK once, with the buttons Not now and Continue">
+<img src="img/bustle-unknown-apps.jpg" width="400" height="511" alt="Android settings screen titled Install unknown apps for Bustle, with the switch Allow from this source turned off">
+
+<h2>What "Different key" means</h2>
+<p>Every Android app is signed with a key. If the copy on your device was signed with a different key than the one Bustle offers, Android refuses to update it. Bustle shows <b>Different key</b> instead of an Install or Update button. To continue you must uninstall the installed copy first, which deletes that app's data.</p>
+<img src="img/different-key.jpg" width="400" height="163" alt="Bustle app page for Sketchpad with an Uninstall button and the message: The installed copy was signed with a different key. It has to be uninstalled before this version can be installed, which deletes its data.">
+</main>
+</body>
+</html>
