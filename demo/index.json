@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:04:14Z",
+  "generatedAt": "2026-12-13T21:17:44Z",
   "apps": [
     {
       "id": "notes",
@@ -167,6 +167,46 @@
         "name": "Sample Developer",
         "url": "https://example.com"
       }
+    },
+    {
+      "id": "bustle",
+      "packageName": "com.jeremyveleber.appstore",
+      "name": "Bustle",
+      "tagline": "A personal app store",
+      "description": "Bustle installs and updates a small set of apps straight from their own catalog, with no Play account in the way. Browse what is available, install it, and update everything in one place. Bustle updates itself too.",
+      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-bustle-v0.2.0/icon.png",
+      "screenshots": {
+        "phone": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-bustle-v0.2.0/phone-1.png"
+        ],
+        "tablet": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-bustle-v0.2.0/tablet-1.png"
+        ]
+      },
+      "versionCode": 2,
+      "versionName": "0.2.0",
+      "minSdk": 30,
+      "targetSdk": 36,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-bustle-v0.2.0/bustle-v0.2.0.apk",
+      "apkSha256": "91a08eef4deabb2caba22d732fc5601f6ae05d13f4cdf668f3cd53dc810e185d",
+      "apkSize": 27507528,
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.QUERY_ALL_PACKAGES",
+        "android.permission.REQUEST_INSTALL_PACKAGES",
+        "android.permission.REQUEST_DELETE_PACKAGES",
+        "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION",
+        "android.permission.ENFORCE_UPDATE_OWNERSHIP",
+        "com.jeremyveleber.appstore.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      ],
+      "updatedAt": "2026-12-13T21:17:44Z",
+      "signerSha256": "60c82a63bc7b47ffae670f25d7950259cf2cf00ab9af3bb6bd33f3af93a733a5"
     }
   ]
 }
