@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T21:32:17Z",
+  "generatedAt": "2026-12-13T02:05:17Z",
   "apps": [
     {
       "id": "notes",
@@ -83,27 +83,27 @@
       "tagline": "Today's highs and lows at a glance",
       "description": "Tide Table shows today's high and low tides for your harbour on one screen. Swipe to see the rest of the week. Sample data only, not for navigation.",
       "note": "Sample tide data is made up. Do not use it to plan a trip on the water.",
-      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-tides-v2.0/icon.png",
+      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-tides-v3.0/icon.png",
       "screenshots": {
         "phone": [
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-tides-v2.0/phone-1.png",
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-tides-v2.0/phone-2.png"
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-tides-v3.0/phone-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-tides-v3.0/phone-2.png"
         ],
         "tablet": [
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-tides-v2.0/tablet-1.png"
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-tides-v3.0/tablet-1.png"
         ]
       },
-      "versionCode": 2,
-      "versionName": "2.0",
+      "versionCode": 3,
+      "versionName": "3.0",
       "minSdk": 30,
       "targetSdk": 36,
       "abis": [],
-      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-tides-v2.0/tides-v2.0.apk",
-      "apkSha256": "27ef3f8c28032bbd8b3b8e3886472f958623ebd5daafe9bfbc6281f6a5d59b89",
+      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-tides-v3.0/tides-v3.0.apk",
+      "apkSha256": "a29caadd89ee2a4f83d4ffadf83ce46f83eb3642ea8beb96341c565431252567",
       "apkSize": 2106350,
       "permissions": [],
-      "changelog": "Added a week view.",
-      "updatedAt": "2026-12-06T20:48:31Z",
+      "changelog": "Shows the next high tide at the top.",
+      "updatedAt": "2026-12-13T02:05:17Z",
       "signerSha256": "016ca90465f22c3f61cea12ccdfa3902f470436f012ec36e1c719a393ae87db7"
     },
     {
