@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T02:05:17Z",
+  "generatedAt": "2026-12-13T21:03:54Z",
   "apps": [
     {
       "id": "notes",
@@ -134,39 +134,6 @@
       "changelog": "Added an undo button.",
       "updatedAt": "2026-12-06T20:48:31Z",
       "signerSha256": "016ca90465f22c3f61cea12ccdfa3902f470436f012ec36e1c719a393ae87db7"
-    },
-    {
-      "id": "stars",
-      "packageName": "com.jeremyveleber.sample.stars",
-      "name": "Star Finder",
-      "tagline": "Point your phone at the sky",
-      "description": "Star Finder uses your phone's sensors to show which stars and planets you are looking at. It needs a recent phone with good motion sensors. Best used on a clear night.",
-      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-stars-v1.0/icon.png",
-      "screenshots": {
-        "phone": [
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-stars-v1.0/phone-1.png",
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-stars-v1.0/phone-2.png"
-        ],
-        "tablet": [
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-stars-v1.0/tablet-1.png"
-        ]
-      },
-      "versionCode": 1,
-      "versionName": "1.0",
-      "minSdk": 36,
-      "targetSdk": 36,
-      "abis": [],
-      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-stars-v1.0/stars-v1.0.apk",
-      "apkSha256": "f460a90d3b7b044975f357ef3f255aee416b517ad6660bdf90224e8acb01ffc8",
-      "apkSize": 2091150,
-      "permissions": [],
-      "changelog": "First release.",
-      "updatedAt": "2026-12-06T20:48:31Z",
-      "signerSha256": "016ca90465f22c3f61cea12ccdfa3902f470436f012ec36e1c719a393ae87db7",
-      "developer": {
-        "name": "Sample Developer",
-        "url": "https://example.com"
-      }
     }
   ]
 }
