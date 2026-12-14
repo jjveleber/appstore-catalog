@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T03:26:43Z",
+  "generatedAt": "2026-12-14T03:27:27Z",
   "apps": [
     {
       "id": "notes",
@@ -139,27 +139,26 @@
       "name": "Star Finder",
       "tagline": "Point your phone at the sky",
       "description": "Star Finder uses your phone's sensors to show which stars and planets you are looking at. It needs a recent phone with good motion sensors. Best used on a clear night.",
-      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-stars-v3.0/icon.png",
+      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-stars-v4.0/icon.png",
       "screenshots": {
         "phone": [
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-stars-v3.0/phone-1.png",
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-stars-v3.0/phone-2.png"
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-stars-v4.0/phone-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-stars-v4.0/phone-2.png"
         ],
         "tablet": [
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-stars-v3.0/tablet-1.png"
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-stars-v4.0/tablet-1.png"
         ]
       },
-      "versionCode": 3,
-      "versionName": "3.0",
+      "versionCode": 4,
+      "versionName": "4.0",
       "minSdk": 36,
       "targetSdk": 36,
       "abis": [],
-      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-stars-v3.0/stars-v3.0.apk",
-      "apkSha256": "fbbfe5924fc1f39a1ce090086dd0090adb5db30e9fd3d8b800e17ce75f7e33c0",
+      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-stars-v4.0/stars-v4.0.apk",
+      "apkSha256": "67de4235b4fcba51879b02ae534fcc0a8611f08256cc3e2d8e691c34313f0215",
       "apkSize": 2091154,
       "permissions": [],
-      "changelog": "Now published by its own developer, with a new signing key.",
-      "updatedAt": "2026-12-13T21:04:04Z",
+      "updatedAt": "2026-12-14T03:27:27Z",
       "signerSha256": "e9b2635b3abdc72cc64ba7922b5349777942c542835f4efedf2d400aad90b051",
       "developer": {
         "name": "Sample Developer",
