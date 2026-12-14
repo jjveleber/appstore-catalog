@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T03:12:39Z",
+  "generatedAt": "2026-12-14T03:16:13Z",
   "apps": [
     {
       "id": "notes",
@@ -53,27 +53,26 @@
       "name": "Tea Timer",
       "tagline": "Steep it right, every time",
       "description": "Tea Timer knows how long each kind of tea wants to steep. Pick a tea, start the timer, and get a nudge when it is ready. It works fully offline.",
-      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-timer-v3.0/icon.png",
+      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-timer-v3.1/icon.png",
       "screenshots": {
         "phone": [
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-timer-v3.0/phone-1.png",
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-timer-v3.0/phone-2.png"
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-timer-v3.1/phone-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-timer-v3.1/phone-2.png"
         ],
         "tablet": [
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-timer-v3.0/tablet-1.png"
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-timer-v3.1/tablet-1.png"
         ]
       },
-      "versionCode": 3,
-      "versionName": "3.0",
+      "versionCode": 4,
+      "versionName": "3.1",
       "minSdk": 30,
       "targetSdk": 36,
       "abis": [],
-      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-timer-v3.0/timer-v3.0.apk",
-      "apkSha256": "728e5019d035a20e1521f2d32a08f47217cf52c9779dc3de2620222ba0e3a318",
+      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-timer-v3.1/timer-v3.1.apk",
+      "apkSha256": "387e7f5249d140108435fc0b20115d7a0b0671fc20e62859910b7001efda0a10",
       "apkSize": 2106346,
       "permissions": [],
-      "changelog": "Added a timer for herbal tea.",
-      "updatedAt": "2026-12-13T21:04:14Z",
+      "updatedAt": "2026-12-14T03:16:13Z",
       "signerSha256": "016ca90465f22c3f61cea12ccdfa3902f470436f012ec36e1c719a393ae87db7"
     },
     {
