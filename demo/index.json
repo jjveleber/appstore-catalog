@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T22:19:23Z",
+  "generatedAt": "2026-12-14T03:12:39Z",
   "apps": [
     {
       "id": "notes",
@@ -174,17 +174,17 @@
       "name": "Bustle",
       "tagline": "A personal app store",
       "description": "Bustle installs and updates a small set of apps straight from their own catalog, with no Play account in the way. Browse what is available, install it, and update everything in one place. Bustle updates itself too.",
-      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-bustle-v0.2.3/icon.png",
+      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-bustle-v0.3.0/icon.png",
       "screenshots": {
         "phone": [
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-bustle-v0.2.3/phone-1.png"
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-bustle-v0.3.0/phone-1.png"
         ],
         "tablet": [
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-bustle-v0.2.3/tablet-1.png"
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-bustle-v0.3.0/tablet-1.png"
         ]
       },
-      "versionCode": 5,
-      "versionName": "0.2.3",
+      "versionCode": 6,
+      "versionName": "0.3.0",
       "minSdk": 30,
       "targetSdk": 36,
       "abis": [
@@ -193,19 +193,24 @@
         "x86",
         "x86_64"
       ],
-      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-bustle-v0.2.3/bustle-v0.2.3.apk",
-      "apkSha256": "89f74a3d26fefa33e1d77817185ad0db11e83fb33b729bb58aae7ad2e1cc857a",
-      "apkSize": 27507528,
+      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-bustle-v0.3.0/bustle-v0.3.0.apk",
+      "apkSha256": "e8e44552079132f228ec33859af6fdabd5e33375478587e684801058c40a2f20",
+      "apkSize": 28759997,
       "permissions": [
         "android.permission.INTERNET",
         "android.permission.QUERY_ALL_PACKAGES",
         "android.permission.REQUEST_INSTALL_PACKAGES",
         "android.permission.REQUEST_DELETE_PACKAGES",
+        "android.permission.POST_NOTIFICATIONS",
         "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION",
         "android.permission.ENFORCE_UPDATE_OWNERSHIP",
+        "android.permission.WAKE_LOCK",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.FOREGROUND_SERVICE",
         "com.jeremyveleber.appstore.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "updatedAt": "2026-12-13T22:19:23Z",
+      "updatedAt": "2026-12-14T03:12:39Z",
       "signerSha256": "60c82a63bc7b47ffae670f25d7950259cf2cf00ab9af3bb6bd33f3af93a733a5"
     }
   ]
