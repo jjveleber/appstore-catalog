@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bustle</title>
-<!-- Screens are from the Android 17 phone emulator, except the last Bustle setting image, which is from the Android 11 tablet emulator. Both are emulators: wording and screens are checked on real devices in M5. The Play Protect prompt did not appear on the emulator (no Play Protect scan of a sideloaded install), so that section is text only and unverified. -->
+<!-- Screens are from the Android 17 phone emulator, except the last Bustle setting image, which is from the Android 11 tablet emulator. Both are emulators. The Play Protect text in section 2 is from the emulator (both prompts were seen there) and is checked on the Pixel in M5. It has no images. -->
 <style>
 body{font-family:system-ui,sans-serif;line-height:1.5;max-width:36rem;margin:0 auto;padding:1rem;color:#1c1b1f;background:#fffbfe}
 h1{font-size:2rem;margin-bottom:.25rem}
@@ -25,7 +25,10 @@ img{display:block;max-width:100%;height:auto;margin:.75rem 0;border:1px solid #c
 <img src="img/browser-unknown-apps.jpg" width="400" height="511" alt="Android settings screen titled Install unknown apps for Chrome, with the switch Allow from this source turned off">
 
 <h2>2. Play Protect may ask about the app</h2>
-<p>While Bustle installs for the first time, Google Play Protect may show a prompt about an app from an unknown developer. Tap <b>More details</b>, then <b>Install anyway</b>. Do not tap <b>Don't install</b>, and do not send the app for scanning unless you want to.</p>
+<p>Google Play Protect warns because Google has not seen this app before. You may see one of two prompts while Bustle installs for the first time.</p>
+<p>If it says <b>App scan recommended</b>, tap <b>Scan app</b>, then tap <b>Install</b> when the scan finishes. Or tap <b>More details</b>, then <b>Install without scanning</b>.</p>
+<p>If it says <b>Harmful app blocked</b>, tap <b>More details</b>, then <b>Install anyway</b>.</p>
+<p>Do not tap <b>Don't install app</b>.</p>
 
 <h2>3. Allow Bustle to install apps</h2>
 <p>The first time you tap Install in Bustle, it asks for your OK once. Tap <b>Continue</b>. Android opens the setting for Bustle: turn on <b>Allow from this source</b>, then go back. Bustle then asks Android to install the app: tap <b>Install</b> on the "Install this app?" screen.</p>
@@ -37,6 +40,12 @@ img{display:block;max-width:100%;height:auto;margin:.75rem 0;border:1px solid #c
 
 <h2>Open Bustle</h2>
 <p>After Bustle installs, tap <b>Open</b> on the installer screen, or find Bustle in your app list. Browse the apps and install the ones you want.</p>
+
+<h2>On a Fire tablet</h2>
+<p>The browser on a Fire tablet is Silk. When the download finishes, allow Silk to install unknown apps, then open the download again. The exact name of the setting on the Fire is added here after testing on a real Fire tablet.</p>
+
+<h2>Updates</h2>
+<p>Bustle checks for updates in the background. After the first app it installs, it asks to send notifications so it can tell you when an update is ready. You can change this later with <b>Allow notifications</b> in Bustle's Settings.</p>
 
 <h2>What "Different key" means</h2>
 <p>Every Android app is signed with a key. If the copy on your device was signed with a different key than the one Bustle offers, Android refuses to update it. Bustle shows <b>Different key</b> instead of an Install or Update button. To continue you must uninstall the installed copy first, which deletes that app's data.</p>
