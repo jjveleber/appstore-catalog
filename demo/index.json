@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T03:36:59Z",
+  "generatedAt": "2026-12-16T00:09:48Z",
   "apps": [
     {
       "id": "notes",
@@ -171,17 +171,17 @@
       "name": "Bustle",
       "tagline": "A personal app store",
       "description": "Bustle installs and updates a small set of apps straight from their own catalog, with no Play account in the way. Browse what is available, install it, and update everything in one place. Bustle updates itself too.",
-      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-bustle-v0.3.0/icon.png",
+      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-bustle-v0.4.0/icon.png",
       "screenshots": {
         "phone": [
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-bustle-v0.3.0/phone-1.png"
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-bustle-v0.4.0/phone-1.png"
         ],
         "tablet": [
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-bustle-v0.3.0/tablet-1.png"
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-bustle-v0.4.0/tablet-1.png"
         ]
       },
-      "versionCode": 6,
-      "versionName": "0.3.0",
+      "versionCode": 7,
+      "versionName": "0.4.0",
       "minSdk": 30,
       "targetSdk": 36,
       "abis": [
@@ -190,8 +190,8 @@
         "x86",
         "x86_64"
       ],
-      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-bustle-v0.3.0/bustle-v0.3.0.apk",
-      "apkSha256": "e8e44552079132f228ec33859af6fdabd5e33375478587e684801058c40a2f20",
+      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-bustle-v0.4.0/bustle-v0.4.0.apk",
+      "apkSha256": "5d825d19f9c7bfae7a1741477eeb13faecd9a65e0ba3ea9abed0ac0797276166",
       "apkSize": 28759997,
       "permissions": [
         "android.permission.INTERNET",
@@ -207,7 +207,8 @@
         "android.permission.FOREGROUND_SERVICE",
         "com.jeremyveleber.appstore.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "updatedAt": "2026-12-14T03:12:39Z",
+      "changelog": "Notifications come back when you turn them on again, and background checks are sturdier.",
+      "updatedAt": "2026-12-16T00:09:48Z",
       "signerSha256": "60c82a63bc7b47ffae670f25d7950259cf2cf00ab9af3bb6bd33f3af93a733a5"
     }
   ]
