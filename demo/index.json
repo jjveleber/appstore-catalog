@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T00:09:48Z",
+  "generatedAt": "2026-12-17T20:42:52Z",
   "apps": [
     {
       "id": "notes",
@@ -52,26 +52,26 @@
       "name": "Tea Timer",
       "tagline": "Steep it right, every time",
       "description": "Tea Timer knows how long each kind of tea wants to steep. Pick a tea, start the timer, and get a nudge when it is ready. It works fully offline.",
-      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-timer-v3.1/icon.png",
+      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-timer-v3.2/icon.png",
       "screenshots": {
         "phone": [
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-timer-v3.1/phone-1.png",
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-timer-v3.1/phone-2.png"
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-timer-v3.2/phone-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-timer-v3.2/phone-2.png"
         ],
         "tablet": [
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-timer-v3.1/tablet-1.png"
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-timer-v3.2/tablet-1.png"
         ]
       },
-      "versionCode": 4,
-      "versionName": "3.1",
+      "versionCode": 5,
+      "versionName": "3.2",
       "minSdk": 30,
       "targetSdk": 36,
       "abis": [],
-      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-timer-v3.1/timer-v3.1.apk",
-      "apkSha256": "387e7f5249d140108435fc0b20115d7a0b0671fc20e62859910b7001efda0a10",
-      "apkSize": 2106346,
+      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-timer-v3.2/timer-v3.2.apk",
+      "apkSha256": "99f10bb330327ceee64fcf8ec9811eb83b2bf8a2276900ccc0b4cbfafef6f5cd",
+      "apkSize": 2106350,
       "permissions": [],
-      "updatedAt": "2026-12-14T03:16:13Z",
+      "updatedAt": "2026-12-17T20:42:52Z",
       "signerSha256": "016ca90465f22c3f61cea12ccdfa3902f470436f012ec36e1c719a393ae87db7"
     },
     {
