@@ -1,1 +1,52 @@
-{"schemaVersion":1,"generatedAt":"2026-12-06T20:50:52Z","apps":[]}
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-18T20:00:22Z",
+  "apps": [
+    {
+      "id": "bustle",
+      "packageName": "com.jeremyveleber.appstore",
+      "name": "Bustle",
+      "tagline": "A personal app store",
+      "description": "Bustle installs and updates a small set of apps straight from their own catalog, with no Play account in the way. Browse what is available, install it, and update everything in one place. Bustle updates itself too.",
+      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/bustle-v1.0.0/icon.png",
+      "screenshots": {
+        "phone": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/bustle-v1.0.0/phone-1.png"
+        ],
+        "tablet": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/bustle-v1.0.0/tablet-1.png"
+        ]
+      },
+      "versionCode": 10,
+      "versionName": "1.0.0",
+      "minSdk": 30,
+      "targetSdk": 36,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/bustle-v1.0.0/bustle-v1.0.0.apk",
+      "apkSha256": "2522b56edd859e3749469c812e86560e7009a8a2075dcfdc996bf5f344e9e42c",
+      "apkSize": 28759997,
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.QUERY_ALL_PACKAGES",
+        "android.permission.REQUEST_INSTALL_PACKAGES",
+        "android.permission.REQUEST_DELETE_PACKAGES",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION",
+        "android.permission.ENFORCE_UPDATE_OWNERSHIP",
+        "android.permission.WAKE_LOCK",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.FOREGROUND_SERVICE",
+        "com.jeremyveleber.appstore.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      ],
+      "changelog": "First release.",
+      "updatedAt": "2026-12-18T20:00:22Z",
+      "signerSha256": "60c82a63bc7b47ffae670f25d7950259cf2cf00ab9af3bb6bd33f3af93a733a5"
+    }
+  ]
+}
