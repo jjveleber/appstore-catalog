@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T21:29:27Z",
+  "generatedAt": "2026-12-18T22:41:16Z",
   "apps": [
     {
       "id": "notes",
@@ -217,15 +217,15 @@
       "name": "Gallery",
       "tagline": "Image gallery and slideshow",
       "description": "Gallery lists every folder on the tablet that has images and shows each one as a thumbnail grid or a full-screen slideshow. It plays animated GIF, WebP and APNG, and opens images from other apps through Open with.",
-      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-gallery-v0.2.2/icon.png",
+      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-gallery-v0.2.3/icon.png",
       "screenshots": {
         "tablet": [
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-gallery-v0.2.2/tablet-1.png",
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-gallery-v0.2.2/tablet-2.png"
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-gallery-v0.2.3/tablet-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-gallery-v0.2.3/tablet-2.png"
         ]
       },
-      "versionCode": 5,
-      "versionName": "0.2.2",
+      "versionCode": 6,
+      "versionName": "0.2.3",
       "minSdk": 30,
       "targetSdk": 36,
       "abis": [
@@ -234,16 +234,16 @@
         "x86",
         "x86_64"
       ],
-      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-gallery-v0.2.2/gallery-v0.2.2.apk",
-      "apkSha256": "fdea1cbda9ae746a1a0ea7d2178a7133710a756fed27a3f781ae989de78dacb9",
+      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-gallery-v0.2.3/gallery-v0.2.3.apk",
+      "apkSha256": "bbf0dd31788a059402e53544abe8e2635b94451deeb6036255f8d78bcd6667e1",
       "apkSize": 23663879,
       "permissions": [
         "android.permission.READ_EXTERNAL_STORAGE",
         "android.permission.READ_MEDIA_IMAGES",
         "com.jjveleber.gallery.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "changelog": "First release in Bustle.",
-      "updatedAt": "2026-12-18T21:29:11Z",
+      "changelog": "Small update to test updates through Bustle.",
+      "updatedAt": "2026-12-18T22:41:16Z",
       "signerSha256": "31f84fc02736746d70a426bd8bea84cf681ac0ed1294bd54adb86438dc79f3cc",
       "sourceUrl": "https://github.com/jjveleber/gallery"
     },
