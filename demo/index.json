@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:06:01Z",
+  "generatedAt": "2026-12-25T13:07:54Z",
   "apps": [
     {
       "id": "notes",
@@ -416,23 +416,23 @@
       "name": "Puzzles",
       "tagline": "Sudoku, nonograms, blocks and pipes, fresh every day",
       "description": "Four logic puzzles in one app: sudoku, nonograms, sliding blocks and pipes. Each has three levels or sizes and a new puzzle of the day, the same one on all of your devices. Sudoku and nonograms never need guessing. It works without a connection and saves every move.",
-      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.0/icon.png",
+      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.1/icon.png",
       "screenshots": {
         "phone": [
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.0/phone-1.png",
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.0/phone-2.png",
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.0/phone-3.png",
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.0/phone-4.png"
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.1/phone-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.1/phone-2.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.1/phone-3.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.1/phone-4.png"
         ],
         "tablet": [
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.0/tablet-1.png",
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.0/tablet-2.png",
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.0/tablet-3.png",
-          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.0/tablet-4.png"
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.1/tablet-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.1/tablet-2.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.1/tablet-3.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.1/tablet-4.png"
         ]
       },
-      "versionCode": 1,
-      "versionName": "1.0.0",
+      "versionCode": 2,
+      "versionName": "1.0.1",
       "minSdk": 30,
       "targetSdk": 36,
       "abis": [
@@ -441,14 +441,14 @@
         "x86",
         "x86_64"
       ],
-      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.0/puzzles-v1.0.0.apk",
-      "apkSha256": "fe0423631dbed932c5c9e017816621211450466f2f59d8da1f856b102a715f76",
+      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.1/puzzles-v1.0.1.apk",
+      "apkSha256": "f08ea85b88c0eed967264cb4038723efd3aba443611a115c6fe9da51bbd7298a",
       "apkSize": 19573624,
       "permissions": [
         "com.jeremyveleber.puzzles.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
-      "changelog": "First release.",
-      "updatedAt": "2026-12-25T10:51:00Z",
+      "changelog": "Blocks and strokes let go properly when a swipe is interrupted.",
+      "updatedAt": "2026-12-25T13:07:54Z",
       "signerSha256": "65171a6894e421f8ea8e4c22c6a29d5ef840ad876f63c24f08a5d53502caa67b"
     },
     {
