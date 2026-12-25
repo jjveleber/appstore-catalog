@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:11:55Z",
+  "generatedAt": "2026-12-25T14:03:22Z",
   "apps": [
     {
       "id": "notes",
@@ -654,6 +654,47 @@
       "changelog": "First release.",
       "updatedAt": "2026-12-25T13:11:55Z",
       "signerSha256": "a0247d1020c656bfb3a0c5b866e4a27f9b5a4c97448c5793243c830d1220bcc4"
+    },
+    {
+      "id": "twoplayer",
+      "packageName": "com.jeremyveleber.twoplayer",
+      "name": "Two Player",
+      "tagline": "Five board games for two, or against the computer",
+      "description": "Four in a Row, Dots and Boxes, Sea Battle, Reversi and 3D Tic-Tac-Toe on a 4x4x4 board. Play with a friend on one screen, or against the computer at three levels. It works offline and saves every move.",
+      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-twoplayer-v1.0.0/icon.png",
+      "screenshots": {
+        "phone": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-twoplayer-v1.0.0/phone-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-twoplayer-v1.0.0/phone-2.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-twoplayer-v1.0.0/phone-3.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-twoplayer-v1.0.0/phone-4.png"
+        ],
+        "tablet": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-twoplayer-v1.0.0/tablet-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-twoplayer-v1.0.0/tablet-2.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-twoplayer-v1.0.0/tablet-3.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-twoplayer-v1.0.0/tablet-4.png"
+        ]
+      },
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "minSdk": 30,
+      "targetSdk": 36,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-twoplayer-v1.0.0/twoplayer-v1.0.0.apk",
+      "apkSha256": "78e3741267e98715673dcb2de8980d6a3c6e2823795f30c347507cf2e7d363b3",
+      "apkSize": 19498877,
+      "permissions": [
+        "com.jeremyveleber.twoplayer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      ],
+      "changelog": "First release.",
+      "updatedAt": "2026-12-25T14:03:22Z",
+      "signerSha256": "1cdfc9c447753f1474cbabaa42baeec99ad939004d67aabecedd8cf92e2ee229"
     }
   ]
 }
