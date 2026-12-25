@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T02:18:06Z",
+  "generatedAt": "2026-12-25T02:26:00Z",
   "apps": [
     {
       "id": "notes",
@@ -363,6 +363,52 @@
       "changelog": "First release.",
       "updatedAt": "2026-12-25T02:18:06Z",
       "signerSha256": "36f0480681fb167562a27cdf1a9765b0f07ff0522620d0050fe39a3428e16449"
+    },
+    {
+      "id": "drop",
+      "packageName": "com.jeremyveleber.drop",
+      "name": "Drop",
+      "tagline": "Photos and files, straight across the room",
+      "description": "Send photos, videos and files between your devices over your own Wi-Fi. Pick what to send, check that both screens show the same six digits, and it moves, encrypted, with no account and no cloud.",
+      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-drop-v1.0.0/icon.png",
+      "screenshots": {
+        "phone": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-drop-v1.0.0/phone-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-drop-v1.0.0/phone-2.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-drop-v1.0.0/phone-3.png"
+        ],
+        "tablet": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-drop-v1.0.0/tablet-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-drop-v1.0.0/tablet-2.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-drop-v1.0.0/tablet-3.png"
+        ]
+      },
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "minSdk": 30,
+      "targetSdk": 36,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-drop-v1.0.0/drop-v1.0.0.apk",
+      "apkSha256": "69b339b65c9692252fbf48e14152c7b2b94585a5182551a43b5a5997fa50fc24",
+      "apkSize": 18887006,
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.CHANGE_WIFI_MULTICAST_STATE",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE",
+        "android.permission.WAKE_LOCK",
+        "android.permission.POST_NOTIFICATIONS",
+        "com.jeremyveleber.drop.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      ],
+      "changelog": "First release.",
+      "updatedAt": "2026-12-25T02:26:00Z",
+      "signerSha256": "8f5eee7185ebf346398118aba954ec7c8503e726d9c42ff48c0f18921a44fdc4"
     }
   ]
 }
