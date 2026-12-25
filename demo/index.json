@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T02:13:19Z",
+  "generatedAt": "2026-12-25T02:18:06Z",
   "apps": [
     {
       "id": "notes",
@@ -324,6 +324,45 @@
       "changelog": "First release.",
       "updatedAt": "2026-12-25T02:13:19Z",
       "signerSha256": "0cca0ecb78e5dd4d7a187d572062b39dbd29082226c83514c92f4052b3815132"
+    },
+    {
+      "id": "whereis",
+      "packageName": "com.jeremyveleber.whereis",
+      "name": "Where'd I Put It",
+      "tagline": "Remember which bin it's in",
+      "description": "Take a photo of a thing before you store it, give it a name and say which bin and shelf. Later, type a few letters and the bin's label comes up big. Misspelled is fine. Move a bin and everything in it moves along. Works offline, with no account: one backup file carries everything to another phone or tablet.",
+      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-whereis-v1.0.0/icon.png",
+      "screenshots": {
+        "phone": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-whereis-v1.0.0/phone-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-whereis-v1.0.0/phone-2.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-whereis-v1.0.0/phone-3.png"
+        ],
+        "tablet": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-whereis-v1.0.0/tablet-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-whereis-v1.0.0/tablet-2.png"
+        ]
+      },
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "minSdk": 30,
+      "targetSdk": 36,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-whereis-v1.0.0/whereis-v1.0.0.apk",
+      "apkSha256": "ec269ba727345e536f5dddafbf5822a492045884da2d2312b09c0e63f34e8d34",
+      "apkSize": 31781740,
+      "permissions": [
+        "android.permission.CAMERA",
+        "com.jeremyveleber.whereis.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      ],
+      "changelog": "First release.",
+      "updatedAt": "2026-12-25T02:18:06Z",
+      "signerSha256": "36f0480681fb167562a27cdf1a9765b0f07ff0522620d0050fe39a3428e16449"
     }
   ]
 }
