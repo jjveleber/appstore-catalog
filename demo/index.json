@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:11:20Z",
+  "generatedAt": "2026-12-25T13:11:55Z",
   "apps": [
     {
       "id": "notes",
@@ -614,6 +614,46 @@
       "changelog": "First release.",
       "updatedAt": "2026-12-25T13:06:01Z",
       "signerSha256": "d2c4117362ce617ebdd212fa660eded79afce577f85acbc9f487bd656ba55f88"
+    },
+    {
+      "id": "upkeep",
+      "packageName": "com.jeremyveleber.upkeep",
+      "name": "Upkeep",
+      "tagline": "When did I last do this, and when is it due?",
+      "description": "Oil changes, furnace filters, houseplants: tap \"Did it\" when it is done, and Upkeep works out the next time by date, by mileage, or whichever comes first. Keep the odometer, notes and photos of receipts with each job. At most one quiet reminder a day. Works offline, with no account: one backup file carries everything, receipts included, to another phone or tablet.",
+      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-upkeep-v1.0.0/icon.png",
+      "screenshots": {
+        "phone": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-upkeep-v1.0.0/phone-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-upkeep-v1.0.0/phone-2.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-upkeep-v1.0.0/phone-3.png"
+        ],
+        "tablet": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-upkeep-v1.0.0/tablet-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-upkeep-v1.0.0/tablet-2.png"
+        ]
+      },
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "minSdk": 30,
+      "targetSdk": 36,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-upkeep-v1.0.0/upkeep-v1.0.0.apk",
+      "apkSha256": "74c04cbf384841259583fbf1d57d77a9bd88416fae7dfd7ec15bd32ebc312e05",
+      "apkSize": 26001461,
+      "permissions": [
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "com.jeremyveleber.upkeep.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      ],
+      "changelog": "First release.",
+      "updatedAt": "2026-12-25T13:11:55Z",
+      "signerSha256": "a0247d1020c656bfb3a0c5b866e4a27f9b5a4c97448c5793243c830d1220bcc4"
     }
   ]
 }
