@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T22:41:16Z",
+  "generatedAt": "2026-12-25T02:13:19Z",
   "apps": [
     {
       "id": "notes",
@@ -284,6 +284,46 @@
       "updatedAt": "2026-12-18T21:29:27Z",
       "signerSha256": "7d2389cb1f47a0f733f22665bc143c145c0567f94e60535d53cec82044eba51d",
       "sourceUrl": "https://github.com/jjveleber/video-editor"
+    },
+    {
+      "id": "cards",
+      "packageName": "com.jeremyveleber.cards",
+      "name": "Cards",
+      "tagline": "Klondike, FreeCell, Spider and cribbage",
+      "description": "Four card games on one quiet table: Klondike, FreeCell, Spider, and cribbage against the computer. Tap a card to move it, or drag it where you want it, with undo in every solitaire. Your game is saved after every move, so it is always there as you left it. No ads, no accounts, no internet.",
+      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-cards-v1.0.0/icon.png",
+      "screenshots": {
+        "phone": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-cards-v1.0.0/phone-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-cards-v1.0.0/phone-2.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-cards-v1.0.0/phone-3.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-cards-v1.0.0/phone-4.png"
+        ],
+        "tablet": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-cards-v1.0.0/tablet-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-cards-v1.0.0/tablet-2.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-cards-v1.0.0/tablet-3.png"
+        ]
+      },
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "minSdk": 30,
+      "targetSdk": 36,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-cards-v1.0.0/cards-v1.0.0.apk",
+      "apkSha256": "5f4218bf7faf7b23f301429e5e7d7e8bd0c4bd3da2df1be51ca215ea1df439fe",
+      "apkSize": 19593565,
+      "permissions": [
+        "com.jeremyveleber.cards.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      ],
+      "changelog": "First release.",
+      "updatedAt": "2026-12-25T02:13:19Z",
+      "signerSha256": "0cca0ecb78e5dd4d7a187d572062b39dbd29082226c83514c92f4052b3815132"
     }
   ]
 }
