@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T10:53:59Z",
+  "generatedAt": "2026-12-25T11:28:34Z",
   "apps": [
     {
       "id": "notes",
@@ -534,6 +534,47 @@
       "changelog": "First release.",
       "updatedAt": "2026-12-25T10:53:59Z",
       "signerSha256": "c238d67dbc6bc7afba1978774db44f3cc82fcc29ca99625ae1d47775ef47f254"
+    },
+    {
+      "id": "tabletop",
+      "packageName": "com.jeremyveleber.tabletop",
+      "name": "Tabletop",
+      "tagline": "Farkle, Five Dice, checkers and backgammon",
+      "description": "A wooden box with four classics: Farkle, Five Dice, checkers and backgammon. Play against the computer, or lay the device flat and play face to face, each side with its own buttons the right way up. Dice games take up to four players, people and computers mixed. Every move is saved, so a game is always there as you left it. No ads, no accounts, no internet.",
+      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-tabletop-v1.0.0/icon.png",
+      "screenshots": {
+        "phone": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-tabletop-v1.0.0/phone-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-tabletop-v1.0.0/phone-2.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-tabletop-v1.0.0/phone-3.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-tabletop-v1.0.0/phone-4.png"
+        ],
+        "tablet": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-tabletop-v1.0.0/tablet-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-tabletop-v1.0.0/tablet-2.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-tabletop-v1.0.0/tablet-3.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-tabletop-v1.0.0/tablet-4.png"
+        ]
+      },
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "minSdk": 30,
+      "targetSdk": 36,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-tabletop-v1.0.0/tabletop-v1.0.0.apk",
+      "apkSha256": "bcd08a641eedf3bd4e2338fcee1552795f23ae67f16b43990c445ae4de39abc9",
+      "apkSize": 19810060,
+      "permissions": [
+        "com.jeremyveleber.tabletop.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      ],
+      "changelog": "First release.",
+      "updatedAt": "2026-12-25T11:28:34Z",
+      "signerSha256": "2436612ab05b1b21a732cee627e5da86bb45fcef227149405fc4710bf4e05914"
     }
   ]
 }
