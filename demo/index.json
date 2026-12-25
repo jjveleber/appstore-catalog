@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T10:51:00Z",
+  "generatedAt": "2026-12-25T10:53:08Z",
   "apps": [
     {
       "id": "notes",
@@ -450,6 +450,49 @@
       "changelog": "First release.",
       "updatedAt": "2026-12-25T10:51:00Z",
       "signerSha256": "65171a6894e421f8ea8e4c22c6a29d5ef840ad876f63c24f08a5d53502caa67b"
+    },
+    {
+      "id": "recipebox",
+      "packageName": "com.jeremyveleber.recipebox",
+      "name": "Recipe Box",
+      "tagline": "Just the recipe, on a card",
+      "description": "Share a recipe page from your browser and only the recipe lands on a card: ingredients and steps, without the ads and the life story. Find it later by name or by an ingredient. Cook mode shows one step at a time in large type, keeps the screen on, and starts timers for the times in a step. Works offline once saved, with no account: one backup file carries everything to another phone or tablet.",
+      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-recipebox-v1.0.0/icon.png",
+      "screenshots": {
+        "phone": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-recipebox-v1.0.0/phone-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-recipebox-v1.0.0/phone-2.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-recipebox-v1.0.0/phone-3.png"
+        ],
+        "tablet": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-recipebox-v1.0.0/tablet-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-recipebox-v1.0.0/tablet-2.png"
+        ]
+      },
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "minSdk": 30,
+      "targetSdk": 36,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-recipebox-v1.0.0/recipebox-v1.0.0.apk",
+      "apkSha256": "3e8ad12e5ec6e07cab1b9a19b2dc263a1cf867db0d3ba3736d76460c125901e1",
+      "apkSize": 25577266,
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.USE_EXACT_ALARM",
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        "com.jeremyveleber.recipebox.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      ],
+      "changelog": "First release.",
+      "updatedAt": "2026-12-25T10:53:08Z",
+      "signerSha256": "1f9330b7636f462d059efaaf7759d99e9773ea6211d45db8e0bf7528e872f9dc"
     }
   ]
 }
