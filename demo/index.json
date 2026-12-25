@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T02:26:00Z",
+  "generatedAt": "2026-12-25T10:51:00Z",
   "apps": [
     {
       "id": "notes",
@@ -409,6 +409,47 @@
       "changelog": "First release.",
       "updatedAt": "2026-12-25T02:26:00Z",
       "signerSha256": "8f5eee7185ebf346398118aba954ec7c8503e726d9c42ff48c0f18921a44fdc4"
+    },
+    {
+      "id": "puzzles",
+      "packageName": "com.jeremyveleber.puzzles",
+      "name": "Puzzles",
+      "tagline": "Sudoku, nonograms, blocks and pipes, fresh every day",
+      "description": "Four logic puzzles in one app: sudoku, nonograms, sliding blocks and pipes. Each has three levels or sizes and a new puzzle of the day, the same one on all of your devices. Sudoku and nonograms never need guessing. It works without a connection and saves every move.",
+      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.0/icon.png",
+      "screenshots": {
+        "phone": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.0/phone-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.0/phone-2.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.0/phone-3.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.0/phone-4.png"
+        ],
+        "tablet": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.0/tablet-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.0/tablet-2.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.0/tablet-3.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.0/tablet-4.png"
+        ]
+      },
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "minSdk": 30,
+      "targetSdk": 36,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-puzzles-v1.0.0/puzzles-v1.0.0.apk",
+      "apkSha256": "fe0423631dbed932c5c9e017816621211450466f2f59d8da1f856b102a715f76",
+      "apkSize": 19573624,
+      "permissions": [
+        "com.jeremyveleber.puzzles.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      ],
+      "changelog": "First release.",
+      "updatedAt": "2026-12-25T10:51:00Z",
+      "signerSha256": "65171a6894e421f8ea8e4c22c6a29d5ef840ad876f63c24f08a5d53502caa67b"
     }
   ]
 }
