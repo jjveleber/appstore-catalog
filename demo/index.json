@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T14:03:22Z",
+  "generatedAt": "2026-12-25T14:15:12Z",
   "apps": [
     {
       "id": "notes",
@@ -695,6 +695,47 @@
       "changelog": "First release.",
       "updatedAt": "2026-12-25T14:03:22Z",
       "signerSha256": "1cdfc9c447753f1474cbabaa42baeec99ad939004d67aabecedd8cf92e2ee229"
+    },
+    {
+      "id": "quickpuzzles",
+      "packageName": "com.jeremyveleber.quickpuzzles",
+      "name": "Quick Puzzles",
+      "tagline": "Six quick games, always fair",
+      "description": "Six quick games in one place: 2048, Block Fit, Bubble Pop, Match Three, Minesweeper and Color Sort. Every Minesweeper board can be solved without guessing, and every Color Sort level has a solution. Each game is saved after every move, with no ads, no accounts and no internet.",
+      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-quickpuzzles-v1.0.0/icon.png",
+      "screenshots": {
+        "phone": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-quickpuzzles-v1.0.0/phone-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-quickpuzzles-v1.0.0/phone-2.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-quickpuzzles-v1.0.0/phone-3.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-quickpuzzles-v1.0.0/phone-4.png"
+        ],
+        "tablet": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-quickpuzzles-v1.0.0/tablet-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-quickpuzzles-v1.0.0/tablet-2.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-quickpuzzles-v1.0.0/tablet-3.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-quickpuzzles-v1.0.0/tablet-4.png"
+        ]
+      },
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "minSdk": 30,
+      "targetSdk": 36,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-quickpuzzles-v1.0.0/quickpuzzles-v1.0.0.apk",
+      "apkSha256": "7cdcd36ace34d62db324bb2d7028a7c5bb2157e7f35629d3b730ce42f7914e25",
+      "apkSize": 19376377,
+      "permissions": [
+        "com.jeremyveleber.quickpuzzles.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      ],
+      "changelog": "First release.",
+      "updatedAt": "2026-12-25T14:15:12Z",
+      "signerSha256": "8cb4bf30ada1ea66f9d7d2ec12415eb3a5be56439eaab147b81ff707d9443bb1"
     }
   ]
 }
