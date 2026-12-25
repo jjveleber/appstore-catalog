@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T14:15:12Z",
+  "generatedAt": "2026-12-25T14:22:38Z",
   "apps": [
     {
       "id": "notes",
@@ -736,6 +736,47 @@
       "changelog": "First release.",
       "updatedAt": "2026-12-25T14:15:12Z",
       "signerSha256": "8cb4bf30ada1ea66f9d7d2ec12415eb3a5be56439eaab147b81ff707d9443bb1"
+    },
+    {
+      "id": "arcade",
+      "packageName": "com.jeremyveleber.arcade",
+      "name": "Arcade",
+      "tagline": "Six quick games of skill",
+      "description": "Six quick games in lantern light: Stack, Snake, Brick Breaker, Hopper, Whack and Air Hockey. Every run is fair and plays the same on phone and tablet, and two can share the table in Air Hockey. A paused run waits for you, and there are no ads and no accounts.",
+      "iconUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-arcade-v1.0.0/icon.png",
+      "screenshots": {
+        "phone": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-arcade-v1.0.0/phone-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-arcade-v1.0.0/phone-2.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-arcade-v1.0.0/phone-3.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-arcade-v1.0.0/phone-4.png"
+        ],
+        "tablet": [
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-arcade-v1.0.0/tablet-1.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-arcade-v1.0.0/tablet-2.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-arcade-v1.0.0/tablet-3.png",
+          "https://github.com/jjveleber/appstore-catalog/releases/download/demo-arcade-v1.0.0/tablet-4.png"
+        ]
+      },
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "minSdk": 30,
+      "targetSdk": 36,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "apkUrl": "https://github.com/jjveleber/appstore-catalog/releases/download/demo-arcade-v1.0.0/arcade-v1.0.0.apk",
+      "apkSha256": "48a2917ea79da1a846fb47890b95e21b3a07e604589437cf3ddd6ae98acb11d4",
+      "apkSize": 19292105,
+      "permissions": [
+        "com.jeremyveleber.arcade.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      ],
+      "changelog": "First release.",
+      "updatedAt": "2026-12-25T14:22:38Z",
+      "signerSha256": "cb97374719f041a9cba8f178a9ea9bf766864b0e099d8258652fd33115f7a521"
     }
   ]
 }
